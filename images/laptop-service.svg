@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="t d">
+<title id="t">Ноутбук в сервисном центре</title><desc id="d">Иллюстрация ноутбука и инструментов для ремонта</desc>
+<rect x="35" y="25" width="570" height="410" rx="34" fill="#dbeafe"/>
+<circle cx="510" cy="110" r="44" fill="#bfdbfe"/><rect x="132" y="82" width="376" height="246" rx="17" fill="#17243a"/>
+<rect x="147" y="97" width="346" height="216" rx="8" fill="#eff6ff"/>
+<rect x="171" y="122" width="150" height="14" rx="7" fill="#2563eb"/><rect x="171" y="151" width="245" height="9" rx="4" fill="#bfdbfe"/><rect x="171" y="171" width="210" height="9" rx="4" fill="#bfdbfe"/>
+<rect x="171" y="208" width="104" height="72" rx="8" fill="#dbeafe"/><rect x="289" y="208" width="174" height="10" rx="5" fill="#93c5fd"/><rect x="289" y="229" width="150" height="10" rx="5" fill="#bfdbfe"/><rect x="289" y="250" width="126" height="10" rx="5" fill="#bfdbfe"/>
+<path d="M92 333h456l-38 34H130z" fill="#64748b"/><path d="M255 333h130l-10 13H265z" fill="#cbd5e1"/>
+<circle cx="480" cy="345" r="43" fill="#2563eb"/><path d="M480 320v50M455 345h50" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<rect x="77" y="370" width="120" height="18" rx="9" fill="#93c5fd"/><rect x="215" y="385" width="92" height="12" rx="6" fill="#bfdbfe"/>
+</svg>
